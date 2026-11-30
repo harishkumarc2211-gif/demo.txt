@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 line 1
 line 2
 =======
@@ -8,3 +9,6 @@ update
 test 
 pr test 
 >>>>>>> p1
+=======
+test p2 
+>>>>>>> p2
