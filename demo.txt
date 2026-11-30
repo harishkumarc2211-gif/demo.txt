@@ -1,2 +1,10 @@
+<<<<<<< HEAD
 line 1
 line 2
+=======
+new line 
+line 
+update 
+test 
+pr test 
+>>>>>>> p1
